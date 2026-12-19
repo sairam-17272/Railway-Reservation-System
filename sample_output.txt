@@ -1,0 +1,173 @@
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: 
+--- AVAILABLE TRAIN SCHEDULE ---
+TrnNo   Train Name              Source         Destination      Avail      Fare(Rs)
+12723   Telangana Express       Hyderabad      New Delhi         60/60     1450.00
+12760   Charminar Express       Hyderabad      Chennai           50/50     980.00
+12702   Hussainsagar Exp        Hyderabad      Mumbai            55/55     1120.00
+12785   Kacheguda Express       Hyderabad      Bengaluru         45/45     890.00
+12806   Janmabhoomi Express     Secunderabad   Visakhapatnam     65/65     760.00
+12724   Dakshin Express         Hyderabad      New Delhi         50/50     1380.00
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: Enter Source Station: Enter Destination Station: Train 12723: Telangana Express | Avail Seats: 60 | Fare: Rs. 1450.00
+Train 12724: Dakshin Express | Avail Seats: 50 | Fare: Rs. 1380.00
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: 
+--- TRAINS SORTED BY FARE (ASCENDING) ---
+TrnNo   Train Name              Source         Destination      Avail      Fare(Rs)
+12806   Janmabhoomi Express     Secunderabad   Visakhapatnam     65/65     760.00
+12785   Kacheguda Express       Hyderabad      Bengaluru         45/45     890.00
+12760   Charminar Express       Hyderabad      Chennai           50/50     980.00
+12702   Hussainsagar Exp        Hyderabad      Mumbai            55/55     1120.00
+12724   Dakshin Express         Hyderabad      New Delhi         50/50     1380.00
+12723   Telangana Express       Hyderabad      New Delhi         60/60     1450.00
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: 
+--- TRAINS SORTED BY TRAIN NUMBER ---
+TrnNo   Train Name              Source         Destination      Avail      Fare(Rs)
+12702   Hussainsagar Exp        Hyderabad      Mumbai            55/55     1120.00
+12723   Telangana Express       Hyderabad      New Delhi         60/60     1450.00
+12724   Dakshin Express         Hyderabad      New Delhi         50/50     1380.00
+12760   Charminar Express       Hyderabad      Chennai           50/50     980.00
+12785   Kacheguda Express       Hyderabad      Bengaluru         45/45     890.00
+12806   Janmabhoomi Express     Secunderabad   Visakhapatnam     65/65     760.00
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: Enter Train Number to book: Enter Passenger Name: Enter Age: Enter Gender (M/F/O): 
+=== TICKET BOOKED SUCCESSFULLY ===
+PNR: 4510001001 | Status: CONFIRMED
+Passenger: Demo A (Age: 20, Gender: M)
+Train: 12723 (Telangana Express) | Hyderabad to New Delhi
+Seat No: 1 | Fare: Rs. 1450.00
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: Enter Train Number to book: Enter Passenger Name: Enter Age: Enter Gender (M/F/O): 
+=== TICKET BOOKED SUCCESSFULLY ===
+PNR: 4510001002 | Status: CONFIRMED
+Passenger: Demo B (Age: 21, Gender: F)
+Train: 12723 (Telangana Express) | Hyderabad to New Delhi
+Seat No: 2 | Fare: Rs. 1450.00
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: Enter PNR Number to cancel (0 to view chart only): Ticket Cancelled Successfully for PNR 4510001001. Seat restored.
+
+--- PASSENGER RESERVATION CHART ---
+4510001001 | Demo A               | 12723 | Seat 1 | Rs. 1450.00 | CANCELLED
+4510001002 | Demo B               | 12723 | Seat 2 | Rs. 1450.00 | CONFIRMED
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: Enter Train Number to book: Enter Passenger Name: Enter Age: Enter Gender (M/F/O): 
+=== TICKET BOOKED SUCCESSFULLY ===
+PNR: 4510001003 | Status: CONFIRMED
+Passenger: Demo C (Age: 22, Gender: M)
+Train: 12723 (Telangana Express) | Hyderabad to New Delhi
+Seat No: 1 | Fare: Rs. 1450.00
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: Enter 10-digit PNR Number: PNR: 4510001003 | Status: CONFIRMED
+Passenger: Demo C (Age: 22, Gender: M)
+Train: 12723 (Telangana Express) | Hyderabad to New Delhi
+Seat No: 1 | Fare: Rs. 1450.00
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: Enter PNR Number to cancel (0 to view chart only): No ticket cancelled.
+
+--- PASSENGER RESERVATION CHART ---
+4510001001 | Demo A               | 12723 | Seat 1 | Rs. 1450.00 | CANCELLED
+4510001002 | Demo B               | 12723 | Seat 2 | Rs. 1450.00 | CONFIRMED
+4510001003 | Demo C               | 12723 | Seat 1 | Rs. 1450.00 | CONFIRMED
+
+====== RAILWAY RESERVATION SYSTEM ======
+1. View All Trains
+2. Search Trains by Source & Destination
+3. Sort Trains by Fare (Bubble Sort)
+4. Sort Trains by Train Number (Selection Sort)
+5. Book Ticket
+6. Check PNR Status
+7. Cancel Ticket & View Chart
+8. Exit
+Enter your choice: Thank you!
